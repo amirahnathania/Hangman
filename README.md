@@ -1,2 +1,3 @@
-# Hangman
-Membuat Permainan Hangman
+Pada tugas ini saya belajar bagaimana cara mengimplementasikan permainan Hangman menggunakan Dart. Dalam proses pengerjaan project ini, saya mendapatkan beberapa pengalaman yang berharga. 
+Awalnya saya sempat merasa takut untuk mengubah kode yang sudah ada karena khawatir terjadi error. Saya juga bingung bagaimana cara memulai project ini. Selain itu, setiap kali saya berpindah laptop, saya harus menyesuaikan kembali dengan kondisi laptop yang berbeda, sehingga proses pengerjaan menjadi lebih lama.
+Namun, dari pengalaman tersebut saya belajar untuk lebih berani mencoba, lebih sabar dalam menyesuaikan diri, serta berusaha memahami alur program secara menyeluruh. Walaupun mengetik kode terasa lama pada awalnya, pengalaman ini membuat saya semakin terbiasa dan kaya saya sedikit lebih percaya diri dalam menulis program 
